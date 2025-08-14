@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(107,32deg, #ff9a9e, #d1370c);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.container > div {
+  font-size: 20px;
+  font-weight: bold;
+  color: #bb1111;
+  border: 2px solid #2c3dd8;
+  display: flex;
+  align-items: center;
+  justify-content: center;   
+}
