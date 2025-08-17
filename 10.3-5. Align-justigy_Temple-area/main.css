@@ -1,0 +1,28 @@
+/* main.css */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f4f4f4;
+}
+
+.container {
+  display: grid; /* вмикаємо грід */
+  grid-template-columns: repeat(3, 150px); /* 3 колонки по 150px */
+  grid-template-rows: repeat(4, 100px);   /* 4 рядки по 100px */
+  gap: 10px; /* відстань між блоками */
+}
+
+.item {
+  background: #4caf50;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 8px;
+}
